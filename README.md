@@ -31,6 +31,7 @@ Important KPIs:
 
 ## HR Executive Dashboard Overview Showing:
 - Total workforce, employee distribution, attrition, absenteeism and labour cost.
+<br>
   <img width="1126" height="627" alt="Construction workforce Analysis Dashboard" src="https://github.com/user-attachments/assets/3e124635-f06d-4ace-a59e-92f23d8fe33c" />
 
 ## Project Workforce Analytics Dashboard Showing:
