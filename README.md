@@ -10,6 +10,7 @@ Management wants to understand:
 - How does workforce availability affect project execution?
 
 6 Key analytical modules:
+<br>
 Workforce Overview	Total employees, departments, designations, locations
 Workforce Utilization	Planned vs actual manpower allocation across projects
 Labour Cost Analysis	Salary, overtime, contract labour costs
